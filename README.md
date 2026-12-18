@@ -14,7 +14,7 @@ I enjoy data cleaning, exploring trends, solving business problems and building 
 - **Machine Learning**
 - **Deep Learning**
 - **Natural Language Processing**
-- **Generative AI**
+- **Generative AI,LLMs**
 - **Retrieval-Augmented Generation**
 - **AI Agents**
 
@@ -36,5 +36,5 @@ Looking for opportunities to apply my analytical skills, solve real-world busine
 
 I'm always interested in learning, collaborating, exploring new ideas and working on a data analytics projects.
 
-
+- **LinkedIN:** www.linkedin.com/in/arjun-p-1536b4455
 
