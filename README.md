@@ -32,7 +32,7 @@ I enjoy data cleaning, exploring trends, solving business problems and building 
 
 Looking for opportunities to apply my analytical skills, solve real-world business problems.
 
-🤝
+# 🤝Let's Connect
 
 I'm always interested in learning, collaborating, exploring new ideas and working on a data analytics projects.
 
